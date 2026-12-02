@@ -11,7 +11,7 @@
 | Product concept | [Lab README – Product](../README.md#product-packpal-ai) |
 | Key features | [Lab README – Key features](../README.md#key-features) |
 | Target user persona | [Lab README – Target user](../README.md#target-user) |
-| Visual prototype / mock-up | `../screenshots/mockup.png` |
+| Visual prototype / mock-up | [View mock-up](../screenshots/mockup.png) |
 
 
 ## Names considered
