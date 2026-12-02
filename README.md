@@ -1,7 +1,7 @@
 # LLM Practical Portfolio
 
 **Module:** PUSL3205 – Large Language Models and Generative AI
-**Student:** Dk Kanishka / 10965244]
+**Student:** Dk Kanishka / 10965244
 This portfolio contains my practical work for PUSL3205. Each lab folder has its own README describing the task, what I did, the results, and how to run the code.
 
 ## Labs
