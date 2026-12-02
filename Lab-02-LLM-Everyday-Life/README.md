@@ -148,4 +148,4 @@ This lab sheet was set as a group activity; I completed it individually.
 - [Discussion summary](group-activity/discussion-summary.md)
 
 ## Presentation
-[Add the slides file or link here]
+As I completed this lab individually, there was no group presentation. 
