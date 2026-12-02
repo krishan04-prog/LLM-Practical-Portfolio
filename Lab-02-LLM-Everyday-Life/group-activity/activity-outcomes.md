@@ -12,7 +12,7 @@
 | Key features | [Lab README – Key features](../README.md#key-features) |
 | Target user persona | [Lab README – Target user](../README.md#target-user) |
 | Visual prototype / mock-up | `../screenshots/mockup.png` |
-| Presentation (2–3 minutes) | [slides file or link] |
+
 
 ## Names considered
 | Name | Meaning |
